@@ -1,0 +1,16 @@
+Equipment,Date,Downtime,Maintenance_Type,Failure_Cause,Repair_Cost,Production_Loss,Month
+Compressor,2026-01-05,20,Corrective,Bearing failure,95000,120000,1
+Generator,2026-01-07,18,Corrective,Electrical fault,93000,110000,1
+Pump,2026-01-09,11,Preventive,Seal wear,25000,0,1
+Boiler,2026-01-11,8,Corrective,Valve failure,45000,60000,1
+Conveyor,2026-01-13,13,Corrective,Belt damage,35000,45000,1
+Compressor,2026-01-15,16,Corrective,Pressure loss,75000,100000,1
+Generator,2026-01-17,12,Preventive,Routine servicing,30000,0,1
+Pump,2026-01-19,9,Corrective,Seal leakage,20000,35000,1
+Boiler,2026-01-21,6,Preventive,Routine servicing,28000,0,1
+Conveyor,2026-01-23,10,Preventive,Belt misalignment,18000,0,1
+Compressor,2026-01-25,14,Corrective,Motor fault,68000,90000,1
+Generator,2026-01-27,15,Corrective,Fuel system fault,85000,95000,1
+Pump,2026-01-29,7,Preventive,Routine servicing,22000,0,1
+Boiler,2026-01-30,5,Preventive,Routine servicing,25000,0,1
+Conveyor,2026-01-31,8,Corrective,Belt damage,32000,40000,1
