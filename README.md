@@ -82,10 +82,13 @@ industrial-maintenance-energy-analysis/
 ├── Dataset/
 │   ├── maintenance.csv
 │   └── energy.csv
+
 ├── Python/
 │   └── Industrial_Maintenance_Energy_Analysis.ipynb
+
 ├── SQL/
 │   └── Industrial_Maintenance_Analysis.sql
+
 └── README.md
 
 ## Author
